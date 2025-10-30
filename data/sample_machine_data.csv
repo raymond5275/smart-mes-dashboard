@@ -1,0 +1,4 @@
+timestamp,machine_id,spindle_load,temperature,status
+2025-10-01 00:00:00,SNK-7,60,40,RUN
+2025-10-01 00:01:00,SNK-7,62,41,RUN
+2025-10-01 00:02:00,SNK-7,85,50,STOP
